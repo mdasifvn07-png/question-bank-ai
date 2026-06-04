@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+pymongo
+motor
+pydantic
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+anthropic
+PyPDF2
+python-docx
+httpx
+reportlab
